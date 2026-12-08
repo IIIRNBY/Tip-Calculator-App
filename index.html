@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <main>
+    <img src="images/logo.svg" alt="logo site" class="logo">
+    <article class="tip-card">
+      <div class="tip-card__container">
+        <form class="tip-card__bill-form" novalidate>
+          <div class="bill__container">
+            <label for="bill"> Bill </label>
+            <span class="bill__error"></span>
+          </div>
+
+          <input 
+            type="number"
+            id="bill"
+            name="bill"
+            placeholder="0"
+            min="0.1"
+            step="any">
+
+        </form>
+
+        <form class="tip-card__tip-form" novalidate>
+          <label for="tip"> Select Tip % </label>
+
+          <div class="tip-form__btns">
+            <button class="btns__btn" type="button" data-value="5"> 5% </button>
+            <button class="btns__btn" type="button" data-value="10"> 10% </button>
+            <button class="btns__btn" type="button" data-value="15"> 15% </button>
+            <button class="btns__btn" type="button" data-value="25"> 25% </button>
+            <button class="btns__btn" type="button" data-value="50"> 50% </button>
+
+            <input 
+              type="number"
+              id="tip"
+              name="tip"
+              placeholder="Custom"
+              min="1"
+              max="100">
+
+          </div>
+        </form>
+
+        <form class="tip-card__persons-form" novalidate>
+          <div class="persons__container">
+            <label for="persons"> Number of People </label>
+            <span class="persons__error"></span>
+          </div>
+
+          <input
+            type="number"
+            id="persons"
+            name="persons"
+            placeholder="0"
+            min="1">
+
+        </form>
+      </div>
+
+      <section class="tip-card__result">
+
+        <div class="result__tip-amount">
+          <div class="tip-amount__text">
+            <h2 class="text-title"> Tip Amount </h2>
+            <p class="text-desc"> / person </p>
+          </div>
+          <h3 class="result__tip-person"> $0.00 </h3>
+        </div>
+
+        <div class="result__total">
+          <div class="total__text">
+            <h2 class="text-title"> Total </h2>
+            <p class="text-desc"> / person </p>
+          </div>
+          <h3 class="result__total-person"> $0.00 </h3>
+        </div>
+
+        <button class="result__btn" type="button"> RESET </button>
+
+      </section>
+
+    </article>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/IIIRNBY" target="_blank">@IIIRNBY</a>.
+  </footer>
+</body>
+</html>

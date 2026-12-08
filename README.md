@@ -25,8 +25,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: []
+- Live Site URL: [https://iiirnby.github.io/Tip-Calculator-App/]
 
 ## My process
 
@@ -49,5 +49,5 @@ Future projects will focus on improving accessibility.
 
 ## Author
 
-- Website - [Add your name here]
+- Website - [https://iiirnby.github.io/Tip-Calculator-App/]
 - Frontend Mentor - [@IIIRNBY]
